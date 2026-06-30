@@ -17,3 +17,4 @@ Python, Pandas, Seaborn, Tableau
 5.New customers (low tenure) are at highest churn risk
 
 ## Dashboard
+https://public.tableau.com/views/Customerchurnanalysisdashboard/Customerchurnanalysisdashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
